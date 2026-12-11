@@ -1,0 +1,12 @@
+{
+  "name": "taskbar-badge",
+  "displayName": "Nanbian Taskbar Badge",
+  "version": "1.0.0",
+  "description": "Silent Windows taskbar badge notifier for Antigravity: shows unread completed count (1..9+) when fully idle in background, and orange '!' when waiting on ask_question.",
+  "author": {
+    "name": "nanbian (xionghao91817-byte)",
+    "url": "https://github.com/xionghao91817-byte"
+  },
+  "repository": "https://github.com/xionghao91817-byte/nanbian-antigravity-taskbar-badge",
+  "homepage": "https://github.com/xionghao91817-byte/nanbian-antigravity-taskbar-badge"
+}

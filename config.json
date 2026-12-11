@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "logging": false,
+  "badge_color": "#E53935",
+  "attention_color": "#FF6D00",
+  "text_color": "#FFFFFF",
+  "border_color": "#FFFFFF",
+  "ignore_termination_reasons": [
+    "USER_CANCELED"
+  ]
+}

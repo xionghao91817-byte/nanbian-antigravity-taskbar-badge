@@ -1,0 +1,35 @@
+{
+  "taskbar-badge": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "bin\\badge-hook.exe --event Stop",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "ask_question",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bin\\badge-hook.exe --event PreToolUse",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "ask_question",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bin\\badge-hook.exe --event PostToolUse",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
